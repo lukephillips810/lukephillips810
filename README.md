@@ -1,6 +1,6 @@
 ### Luke Phillips
 
-MIS student at the University of Georgia's Terry College of Business, building software around agent systems, developer infrastructure and robotics.
+MIS + AI + ENTR student at the University of Georgia's Terry College of Business, building software around agent systems, developer infrastructure and robotics.
 
 The work here connects product interfaces to the systems underneath: context routing, simulation, state machines, evidence records and failure handling. Current focus: **Rekursive**, a creative studio for robot behavior.
 
